@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://cocbvi2nqmmar"]
+
+[ext_resource type="Script" uid="uid://ctun06fnvf4lh" path="res://scripts/food.gd" id="1_af40f"]
+[ext_resource type="Texture2D" uid="uid://d5xto3k62atb" path="res://resourses/apple.png" id="1_xven1"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xven1"]
+radius = 68.0
+height = 162.0
+
+[node name="food" type="Area2D"]
+collision_mask = 2
+script = ExtResource("1_af40f")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_xven1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_xven1")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

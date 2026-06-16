@@ -1,0 +1,15 @@
+[gd_scene load_steps=5 format=3 uid="uid://b8yexx1klt6b6"]
+
+[ext_resource type="Script" uid="uid://bdid32v0tw32" path="res://scripts/game_manager.gd" id="1_b7fk2"]
+[ext_resource type="PackedScene" uid="uid://b45apw1qbaa3p" path="res://scenes/bird.tscn" id="2_7j6cu"]
+[ext_resource type="PackedScene" uid="uid://cocbvi2nqmmar" path="res://scenes/food.tscn" id="3_b7fk2"]
+[ext_resource type="PackedScene" uid="uid://chvcngbrt01go" path="res://scenes/loudspeaker.tscn" id="4_pcrgm"]
+
+[node name="desktop pet" type="Node2D"]
+script = ExtResource("1_b7fk2")
+
+[node name="bird" parent="." instance=ExtResource("2_7j6cu")]
+
+[node name="food" parent="." instance=ExtResource("3_b7fk2")]
+
+[node name="loudspeaker" parent="." instance=ExtResource("4_pcrgm")]
